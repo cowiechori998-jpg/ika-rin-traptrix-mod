@@ -1,0 +1,801 @@
+{
+  "add": [
+    {
+      "id": 82738277,
+      "name": "Traptrix Mantis",
+      "type": "Effect Monster",
+      "race": "Insect",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 1500,
+      "defense": 1300,
+      "desc": "Unaffected by the effects of \"Hole\" Normal Traps. When this card is Normal Summoned: You can add 1 \"Traptrix\" monster from your Deck to your hand. Once per turn (Quick Effect): You can target 1 Set Spell/Trap you control; return that target to the hand, then you can Set 1 Spell/Trap from your hand.",
+      "strings": [
+        "Search \"Traptrix\" monster",
+        "Return to hand",
+        "Set 1 Spell/Trap from your hand?"
+      ],
+      "data": {
+        "type": 33,
+        "race": "2048",
+        "attribute": 1,
+        "setcodes": [
+          138
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 91812341,
+      "name": "Traptrix Myrmeleo",
+      "type": "Effect Monster",
+      "race": "Insect",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 1600,
+      "defense": 1200,
+      "desc": "Unaffected by the effects of \"Hole\" Normal Traps. When this card is Normal Summoned: You can add 1 \"Hole\" Normal Trap from your Deck to your hand. If this card is Special Summoned: Target 1 Spell/Trap your opponent controls; destroy that target.",
+      "strings": [
+        "Add to hand",
+        "Destroy"
+      ],
+      "data": {
+        "type": 33,
+        "race": "2048",
+        "attribute": 1,
+        "setcodes": [
+          138
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 45803070,
+      "name": "Traptrix Dionaea",
+      "type": "Effect Monster",
+      "race": "Plant",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 1700,
+      "defense": 1100,
+      "desc": "Unaffected by the effects of \"Hole\" Normal Traps. When this card is Normal Summoned: You can target 1 \"Traptrix\" monster in your GY; Special Summon that target in Defense Position. When this card is Special Summoned: You can target 1 \"Hole\" Normal Trap in your GY; Set that target, but banish it during the End Phase of your next turn if it is still on the field. You can only use this effect of \"Traptrix Dionaea\" once per turn.",
+      "strings": [
+        "Special Summon"
+      ],
+      "data": {
+        "type": 33,
+        "race": "1024",
+        "attribute": 1,
+        "setcodes": [
+          138
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 55428242,
+      "name": "Traptrix Atrax",
+      "type": "Effect Monster",
+      "race": "Insect",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 1800,
+      "defense": 1000,
+      "desc": "Unaffected by the effects of \"Hole\" Normal Traps. You can activate \"Hole\" Normal Trap Cards from your hand. The activation and effects of Normal Traps activated on your field cannot be negated.",
+      "strings": [
+        "Activate using \"Traptrix Atrax\""
+      ],
+      "data": {
+        "type": 33,
+        "race": "2048",
+        "attribute": 1,
+        "setcodes": [
+          138
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 28201945,
+      "name": "Traptrix Nepenthes",
+      "type": "Effect Monster",
+      "race": "Plant",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 800,
+      "defense": 2000,
+      "desc": "Unaffected by the effects of \"Hole\" Normal Traps. If you activate a \"Hole\" Normal Trap Card (except during the Damage Step): You can add to your hand, or Special Summon, 1 \"Traptrix\" monster from your Deck, except \"Traptrix Nepenthes\". You can only use this effect of \"Traptrix Nepenthes\" once per turn.",
+      "strings": [
+        "Add 1 \"Traptrix\" monster from your Deck.",
+        "Special Summon"
+      ],
+      "data": {
+        "type": 33,
+        "race": "1024",
+        "attribute": 1,
+        "setcodes": [
+          138
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 88078306,
+      "name": "Traptrix Genlisea",
+      "type": "Effect Monster",
+      "race": "Plant",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 1200,
+      "defense": 1600,
+      "desc": "Unaffected by the effects of \"Hole\" Normal Traps. You can Tribute this card; Set 2 \"Hole\" Normal Traps with different names, 1 from your Deck and 1 from your GY, but banish them when they leave the field. You can only use this effect of \"Traptrix Genlisea\" once per turn.",
+      "strings": [
+        "Set 2 \"Hole\" Normal Traps"
+      ],
+      "data": {
+        "type": 33,
+        "race": "1024",
+        "attribute": 1,
+        "setcodes": [
+          138
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 28868394,
+      "name": "Traptrix Vesiculo",
+      "type": "Effect Monster",
+      "race": "Plant",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 1400,
+      "defense": 1400,
+      "desc": "Unaffected by the effects of \"Hole\" Normal Traps. You can only use 1 of the following effects of \"Traptrix Vesiculo\" per turn, and only once that turn. You can send 1 Set Trap you control to the GY; Special Summon this card from your hand. If you control no cards in your Spell & Trap Zone: You can banish this card from your GY, then target 1 \"Hole\" Normal Trap in your GY; Set it to your field.",
+      "strings": [
+        "Special Summon itself from hand",
+        "Set 1 \"Hole\" Normal Trap from your GY"
+      ],
+      "data": {
+        "type": 33,
+        "race": "1024",
+        "attribute": 1,
+        "setcodes": [
+          138
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 49027020,
+      "name": "Traptrix Pudica",
+      "type": "Effect Monster",
+      "race": "Plant",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 900,
+      "defense": 1900,
+      "desc": "Unaffected by the effects of \"Hole\" Normal Traps. You can only use each of the following effects of \"Traptrix Pudica\" once per turn. When this card is Normal Summoned: You can add 1 \"Traptrip Garden\" from your Deck to your hand. If this card is Special Summoned: You can target 1 Special Summoned monster your opponent controls; banish it, also during the next Standby Phase, your opponent can Special Summon 1 of their banished monsters.",
+      "strings": [
+        "Search 1 \"Traptrip Garden\"",
+        "Banish 1 opponent's Special Summoned monster",
+        "Affected  by \"Traptrix Pudica\"",
+        "Special Summon 1 of your banished monsters due to the effect of \"Traptrix Pudica\"?"
+      ],
+      "data": {
+        "type": 33,
+        "race": "1024",
+        "attribute": 1,
+        "setcodes": [
+          138
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 75416738,
+      "name": "Traptrix Arachnocampa",
+      "type": "Effect Monster",
+      "race": "Insect",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 1300,
+      "defense": 1500,
+      "desc": "Unaffected by the effects of \"Hole\" Normal Traps. The first time each Set card in your Spell & Trap Zone would be destroyed by card effect each turn, it is not destroyed. During the Main Phase, if you control a \"Traptrix\" monster (Quick Effect): You can Special Summon this card from your hand, also you cannot Special Summon monsters from the Extra Deck for the rest of this turn, except Insect or Plant monsters. You can only use this effect of \"Traptrix Arachnocampa\" once per turn.",
+      "strings": [
+        "Special Summon this card",
+        "Affected by \"Traptrix Arachnocampa\": cannot Special Summon from the Extra Deck, except Insect and Plant monsters"
+      ],
+      "data": {
+        "type": 33,
+        "race": "2048",
+        "attribute": 1,
+        "setcodes": [
+          138
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 27134209,
+      "name": "Beargram, Shelled Emperor of the Forest Crown",
+      "type": "Effect Monster",
+      "race": "Insect",
+      "attribute": "EARTH",
+      "level": 9,
+      "atk": 3400,
+      "defense": 2900,
+      "desc": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand or GY) by banishing 3 Insect and/or Plant monsters from your hand and/or GY. You can only Special Summon \"Beargram, Shelled Emperor of the Forest Crown\" once per turn. Your opponent cannot activate monster effects in response to your Spell/Trap Card or effect activation. Once per turn, during your Main Phase: You can destroy all face-up monsters on the field, except Insect and Plant monsters, also this card cannot attack directly for the rest of this turn.",
+      "strings": [
+        "Destroy all face-up monsters on the field"
+      ],
+      "data": {
+        "type": 33554465,
+        "race": "2048",
+        "attribute": 1
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 53416326,
+      "name": "Fairyant the Circular Sorcerer",
+      "type": "Effect Monster",
+      "race": "Insect",
+      "attribute": "WIND",
+      "level": 3,
+      "atk": 800,
+      "defense": 1500,
+      "desc": "If an Insect or Plant monster is in either GY, you can Special Summon this card (from your hand). You can only Special Summon \"Fairyant the Circular Sorcerer\" once per turn this way. If this card you control would be used as Synchro Material for an Insect or Plant monster, you can treat it as a non-Tuner.",
+      "data": {
+        "type": 4129,
+        "race": "2048",
+        "attribute": 8
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 71278040,
+      "name": "Parallel eXceed",
+      "type": "Effect Monster",
+      "race": "Cyberse",
+      "attribute": "WIND",
+      "level": 8,
+      "atk": 2000,
+      "defense": 2000,
+      "desc": "If this card is Special Summoned by the effect of \"Parallel eXceed\", its Level becomes 4 and its original ATK/DEF become halved. You can only use each of the following effects of \"Parallel eXceed\" once per turn.\r\n● If you Link Summon: You can Special Summon this card from your hand to your zone that Link Monster points to.\r\n● If this card is Normal or Special Summoned: You can Special Summon 1 \"Parallel eXceed\" from your Deck.",
+      "strings": [
+        "Special Summon",
+        "Special Summon 1 \"Parallel eXceed\""
+      ],
+      "data": {
+        "type": 33,
+        "race": "16777216",
+        "attribute": 8
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 12801833,
+      "name": "Traptrip Garden",
+      "type": "Spell Card",
+      "race": "Field",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "During your Main Phase, you can Normal Summon 1 \"Traptrix\" monster, in addition to your Normal Summon/Set. (You can only gain this effect once per turn.) The first time each Insect or Plant monster you control would be destroyed by battle each turn, it is not destroyed. You can banish 1 monster you control; Special Summon 1 \"Traptrix\" monster from your hand or GY. You can only use this effect of \"Traptrip Garden\" once per turn.",
+      "strings": [
+        "Normal Summon (\"Traptrip Garden\")",
+        "Special Summon 1 \"Traptrix\" from your hand/GY"
+      ],
+      "data": {
+        "type": 524290,
+        "race": "0",
+        "attribute": 0
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 48805472,
+      "name": "Traptantalizing Tune",
+      "type": "Spell Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Discard 1 Level 4 Insect or Plant monster, or 1 Normal Trap; draw 2 cards. You can banish this card from your GY, then target 1 of your banished Level 4 Insect or Plant monsters, or Normal Traps; place it on the bottom of the Deck. You can only use each effect of \"Traptantalizing Tune\" once per turn.",
+      "strings": [
+        "Draw 2 cards",
+        "Place on the bottom of the Deck"
+      ],
+      "data": {
+        "type": 2,
+        "race": "0",
+        "attribute": 0
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 35726888,
+      "name": "Foolish Burial Goods",
+      "type": "Spell Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Send 1 Spell/Trap from your Deck to the GY. You can only activate 1 \"Foolish Burial Goods\" per turn.",
+      "data": {
+        "type": 2,
+        "race": "0",
+        "attribute": 0
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 74577599,
+      "name": "Traptrix Holeutea",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "You can activate this card the turn it was Set, by discarding 1 Normal Trap. Special Summon this card in Defense Position as a Normal Monster (Plant/EARTH/Level 4/ATK 400/DEF 2400). (This card is NOT treated as a Trap.) You can banish this card from your GY, then target 1 \"Traptrix\" monster in your GY; Special Summon it. You can only use 1 \"Traptrix Holeutea\" effect per turn, and only once that turn.",
+      "strings": [
+        "Special Summon this card as a Normal Monster ",
+        "Activate using \"Traptrix Holeutea\"",
+        "Special Summon 1 \"Traptrix\" monster from your GY"
+      ],
+      "data": {
+        "type": 4,
+        "race": "1024",
+        "attribute": 1,
+        "setcodes": [
+          138,
+          137
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 29616929,
+      "name": "Traptrix Trap Hole Nightmare",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "When a monster that was Special Summoned this turn activates its effect on your opponent's field: Negate that effect, and if you do, destroy that card.",
+      "strings": [
+        "Negate and destroy"
+      ],
+      "data": {
+        "type": 4,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          76
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 28654932,
+      "name": "Deep Dark Trap Hole",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "When a Level 5 or higher Effect Monster(s) is Special Summoned: Banish that Level 5 or higher Effect Monster(s).",
+      "data": {
+        "type": 4,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          76
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 1005587,
+      "name": "Void Trap Hole",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "When your opponent Special Summons a monster(s) with 2000 or more ATK: Negate the effects of 1 of those monsters with 2000 or more ATK, and if you do, destroy it.",
+      "data": {
+        "type": 4,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          76,
+          197
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 51976476,
+      "name": "Double Trap Hole",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "When your opponent Special Summons a monster(s) in Defense Position: Banish those monster(s) that were Summoned in (and are currently in) Defense Position.\r\n\r\n* The above text is unofficial and describes the card's functionality in the OCG.",
+      "data": {
+        "type": 4,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          76
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 75902998,
+      "name": "Trap Hole of Spikes",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "When an opponent's monster that was Normal or Special Summoned this turn declares an attack: Destroy that attacking monster, and if you do, inflict damage to your opponent equal to half the original ATK of that monster.",
+      "data": {
+        "type": 4,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          76
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 69599136,
+      "name": "Floodgate Trap Hole",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "When your opponent Summons a monster(s): Change that monster(s) to face-down Defense Position. Monsters changed to face-down Defense Position by this effect cannot change their battle positions.",
+      "data": {
+        "type": 4,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          76
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 84640866,
+      "name": "Network Trap Hole",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "When your opponent Special Summons a monster(s) from the Main Deck or GY: Banish it face-down.",
+      "data": {
+        "type": 4,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          76
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 9581215,
+      "name": "Chain Hole",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "When your opponent activates a monster effect in response to a card or effect activation: Negate that opponent's effect, then, your opponent can banish 1 card from their hand or Deck with the same original name as that negated card. If they did not, you can banish 1 random card from their hand.",
+      "strings": [
+        "Banish a card with the same name as the negated card?",
+        "Banish a random card from the opponent's hand?"
+      ],
+      "data": {
+        "type": 4,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          137
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 31548215,
+      "name": "Gravedigger's Trap Hole",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "(This card is not treated as a \"Trap Hole\" card, but is still treated as a \"Hole\" card.)\r\nWhen your opponent activates a monster effect in their hand or GY, or when your opponent's banished monster effect is activated: Negate its effect, and if you do, inflict 2000 damage to your opponent.\r\n\r\n* The above text is unofficial and describes the card's functionality in the OCG.",
+      "data": {
+        "type": 4,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          137
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 75294187,
+      "name": "Terrifying Trap Hole Nightmare",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "If your opponent has Special Summoned a monster(s) this turn: Target 1 monster your opponent controls with 2000 or more ATK; destroy it, then if you have a \"Hole\" Normal Trap in your GY, you can banish 1 monster from your opponent's GY. You can only activate 1 \"Terrifying Trap Hole Nightmare\" per turn.",
+      "strings": [
+        "Destroy 1 opponent's monster",
+        "Banish 1 monster from your opponent's GY?"
+      ],
+      "data": {
+        "type": 4,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          76
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 89569453,
+      "name": "Banishing Trap Hole",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "When your opponent Summons a monster(s) with 1500 or less ATK: Banish that monster(s) with 1500 or less ATK, face-down.",
+      "strings": [
+        "Banish a monster face-down"
+      ],
+      "data": {
+        "type": 4,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          76
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 10529441,
+      "name": "Foolish Trap Hole",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "When a monster effect is activated on your opponent's field, during a turn your opponent has Special Summoned: Destroy the monster that activated its effect, then if your opponent controls a card(s) in its adjacent Monster Zones and/or Spell & Trap Zones, destroy them.",
+      "strings": [
+        "Destroy the monster that activated its effect"
+      ],
+      "data": {
+        "type": 4,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          76
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 98827725,
+      "name": "The Phantom Knights of Shade Brigandine",
+      "type": "Trap Card",
+      "race": "Normal",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "Special Summon this card in Defense Position as a Normal Monster (Warrior/DARK/Level 4/ATK 0/DEF 300). (This card is NOT treated as a Trap.) If you have no Traps in your GY, you can activate this card the turn it was Set. You can only activate 1 \"The Phantom Knights of Shade Brigandine\" per turn.",
+      "strings": [
+        "Activate using \"The Phantom Knights of Shade Brigandine\""
+      ],
+      "data": {
+        "type": 4,
+        "race": "1",
+        "attribute": 32,
+        "setcodes": [
+          4315
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    },
+    {
+      "id": 3734202,
+      "name": "Naturia Sacred Tree",
+      "type": "Trap Card",
+      "race": "Continuous",
+      "level": 0,
+      "atk": 0,
+      "defense": 0,
+      "desc": "If this card is sent to the GY: Add 1 \"Naturia\" card from your Deck to your hand, except \"Naturia Sacred Tree\". You can only use 1 of the following effects of \"Naturia Sacred Tree\" per turn, and only once that turn.\r\n● You can Tribute 1 EARTH Insect monster; Special Summon 1 Level 4 or lower EARTH Plant monster from your Deck.\r\n● You can Tribute 1 EARTH Plant monster; Special Summon 1 Level 4 or lower EARTH Insect monster from your Deck.",
+      "strings": [
+        "Special Summon 1 Level 4 or lower EARTH Plant monster",
+        "Special Summon 1 Level 4 or lower EARTH Insect monster",
+        "Add to hand"
+      ],
+      "data": {
+        "type": 131076,
+        "race": "0",
+        "attribute": 0,
+        "setcodes": [
+          42
+        ]
+      },
+      "packs": [
+        {
+          "pack": "MOD-TRAPTRIX",
+          "rarity": "Common"
+        }
+      ]
+    }
+  ]
+}

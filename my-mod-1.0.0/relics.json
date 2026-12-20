@@ -1,0 +1,37 @@
+{
+  "add": [
+    {
+      "name": "Mantis's Ambush Lure",
+      "art": "thn.png",
+      "description": "All \"Traptrix\" monsters you control gain 300 ATK/DEF. Once per turn, when a Set Spell/Trap Card you control is returned to the hand (triggering off Traptrix Mantis's Quick Effect) or when a Normal Trap Card is activated, draw 1 card and gain 300 LP.",
+      "price": 75,
+      "key": "thn",
+      "never_for": [
+        "Ika"
+      ]
+    },
+    {
+      "shadow": true,
+      "name": "Cursed Pitfall of Sera",
+      "art": "cursed_pitfall.png",
+      "description": "You can activate \"Hole\" Normal Trap Cards from your hand during either player's turn, and the activation and effects of your Normal Traps cannot be negated.\nYou cannot Special Summon monsters from the Extra Deck, except Insect or Plant monsters, and you lose 500 LP each time you activate a Trap Card from your hand.\n",
+      "key": "cursed_pitfall",
+      "never_for": [
+        "Ika"
+      ]
+    },
+    {
+      "fused_from": [
+        "cursed_pitfall",
+        "thn"
+      ],
+      "name": "Sovereign's Forbidden Garden",
+      "art": "forbidden_garden.png",
+      "description": "Removes the Extra Deck restriction and LP loss drawback. All \"Traptrix\" monsters you control gain 600 ATK/DEF. You can activate \"Hole\" Normal Trap Cards from your hand, their activations cannot be negated, and the first time you activate a Normal Trap Card each turn, draw 1 card and Set 1 random \"Hole\" Normal Trap directly from your Deck.\n",
+      "never_for": [
+        "Ika"
+      ],
+      "key": "forbidden_garden"
+    }
+  ]
+}

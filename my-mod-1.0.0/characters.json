@@ -1,0 +1,26 @@
+{
+  "roster": {
+    "hide": [
+      "Ika"
+    ]
+  },
+  "add": [
+    {
+      "name": "Ika Rin",
+      "key": "Ika",
+      "sprite": "characters/Ika.png",
+      "background": "characters/Ika-background.png",
+      "more_starting_relics": [
+        "hive"
+      ],
+      "starting_packs": [
+        "MOD-TRAPTRIX",
+        "character",
+        "character",
+        "character"
+      ],
+      "starting_relic": "earth",
+      "pack": "MOD-TRAPTRIX"
+    }
+  ]
+}

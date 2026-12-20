@@ -1,0 +1,18 @@
+{
+  "add": [
+    {
+      "name": "traptrix",
+      "id": "MOD-TRAPTRIX",
+      "common": [
+        62325062,
+        29401950,
+        4206964
+      ],
+      "cards_per_pack": 9,
+      "price": 15,
+      "characters": [
+        "Ika"
+      ]
+    }
+  ]
+}
